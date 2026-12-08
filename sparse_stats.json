@@ -1,0 +1,1 @@
+{"train_time_sec": 14.864242792129517, "index_build_time_sec": 0.6304879188537598, "index_size_bytes": 8923920, "avg_query_latency_ms": 17.668819427490234, "num_docs": 5489, "vocab_size": 12206, "avg_nnz_per_doc": 203.2228092548734}
